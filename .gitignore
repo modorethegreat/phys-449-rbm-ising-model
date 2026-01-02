@@ -1,0 +1,19 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore virtual environment
+venv/
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore large data files and model checkpoints
+data/ising_data.npz
+checkpoints/*.pth
+
+# Ignore any plots or outputs generated
+*.png
+*.jpg
+*.pdf
